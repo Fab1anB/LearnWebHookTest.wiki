@@ -1,3 +1,3 @@
 Welcome to the LearnWebHookTest wiki!
 
-Hallo Welt.
+Hallo Welt. I got hooked!
